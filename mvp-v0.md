@@ -6,7 +6,6 @@ V0 mvp:
 Copied and pasted code pieces of CHATGPT notes together to work for me
 
 ```
-
 import bpy
 
 def get_or_set_material_to_obj(item, material_name ):
