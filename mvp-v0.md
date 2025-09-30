@@ -5,7 +5,7 @@ V0 mvp:
 
 Copied and pasted code pieces of CHATGPT notes together to work for me
 
-
+```
 
 import bpy
 
@@ -35,11 +35,12 @@ def select_option(code):
 select_option(1)
 
 #meant to add new materials into a mesh. Works. But in object mode.
-
+```
 
 V1  924pm
 Make a new case that replaces an existing slot by name only. The code does nothing. I need help.
 
+```
 import bpy
 
 def get_or_set_material_to_obj(item, material_name, action):
@@ -94,13 +95,15 @@ def select_option(code):
 select_option(1)
 
 
-
+```
 
 
 I want to make a script that replaces a slot with another by name. I tried using a range loop to retrieve the indice of a matching target material before checking if a material exists in bpy materials or not. But nothing's working.
 ChatGPT said:
 Got it — you want to replace a material slot on a mesh with another material by name. Let’s build this step by step.
 Here’s a working example:
+
+```
 import bpy
 
 # Name of the material you want to replace
@@ -125,6 +128,7 @@ if obj and obj.type == 'MESH':
             print(f"Replaced {old_mat_name} with {new_mat_name} in slot {i}")
 else:
     print("No mesh object selected.")
+```
 
 Key things to note:
 obj.data.materials is the slot list, so you must assign into it by index (obj.data.materials[i] = new_mat).
